@@ -1,0 +1,11 @@
+.tools/
+**/obj/
+**/bin/
+artifacts/
+.vs/
+*.user
+*.suo
+*.pdb
+*.zip
+*.log
+settings.json

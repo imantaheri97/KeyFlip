@@ -54,8 +54,8 @@ function Write-ReleaseArchive([string]$name, [hashtable]$entries) {
 }
 Write-ReleaseArchive 'KeyFlip-Portable-win-x64.zip' @{'KeyFlip/'=$portable}
 Write-ReleaseArchive 'KeyFlip-Source.zip' @{''=$source}
-Write-ReleaseArchive 'KeyFlip-1.0.1-win-x64.zip' @{'Standalone/'=$single; 'Portable/'=$portable; 'Source/'=$source}
-$hashes = foreach ($file in (Get-Item "$single/KeyFlip.exe","$out/KeyFlip-1.0.1-win-x64.zip","$out/KeyFlip-Portable-win-x64.zip","$out/KeyFlip-Source.zip")) {
+Write-ReleaseArchive 'KeyFlip-1.0.2-win-x64.zip' @{'Standalone/'=$single; 'Portable/'=$portable; 'Source/'=$source}
+$hashes = foreach ($file in (Get-Item "$single/KeyFlip.exe","$out/KeyFlip-1.0.2-win-x64.zip","$out/KeyFlip-Portable-win-x64.zip","$out/KeyFlip-Source.zip")) {
     (Get-FileHash $file.FullName -Algorithm SHA256).Hash.ToLowerInvariant()+'  '+[IO.Path]::GetRelativePath($out,$file.FullName).Replace('\','/')
 }
 $hashes | Set-Content "$out/SHA256SUMS.txt" -Encoding ascii

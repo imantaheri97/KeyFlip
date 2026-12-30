@@ -98,9 +98,12 @@ public static class Conversion
             if (dir == Direction.ToPersian)
             {
                 if (opt.PeAliases && c is '\\' or '`') output.Append('پ');
+                else if (opt.PeAliases && c == 'm') output.Append('ئ');
                 else if (map.Forward.TryGetValue(c, out var value)) output.Append(value);
                 else output.Append(c);
             }
+            else if (opt.PeAliases && c == 'ئ') output.Append('m');
+            else if (opt.PeAliases && c == 'پ') output.Append('\\');
             else if (c == 'ر' && input.AsSpan(i).StartsWith(map.Rial, StringComparison.Ordinal))
             {
                 output.Append(opt.Standard ? '$' : 'R');

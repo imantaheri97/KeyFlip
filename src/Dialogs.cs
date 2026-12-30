@@ -91,7 +91,7 @@ internal sealed partial class Main
         var preview = Toggle("پیش نمایش متن ترکیبی یا مبهم", "Preview mixed or ambiguous selections", p.Preview);
         TitleOf(L("چیدمان و محافظت از متن", "Layout and protection"));
         var standard = Toggle("فارسی استاندارد (خاموش برای فارسی معمولی)", "Persian Standard (off for Persian)", p.Rules.Standard);
-        var pe = Toggle("تبدیل بک اسلش و بک تیک به «پ»", "Map backslash and backtick to پ", p.Rules.PeAliases);
+        var pe = Toggle("نگاشت ویژه «پ» و «ئ»", "Custom keys for پ and ئ", p.Rules.PeAliases);
         var links = Toggle("حفظ لینک ها و نشانی های ایمیل", "Preserve links and email addresses", p.Rules.Links);
         var numbers = Toggle("حفظ اعداد", "Preserve numbers", p.Rules.Numbers);
         var english = Toggle("حفظ واژه های رایج انگلیسی و فهرست شخصی", "Preserve common English words and custom words", p.Rules.English);

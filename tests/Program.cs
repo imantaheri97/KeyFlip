@@ -21,7 +21,18 @@ foreach (bool standard in new[] { false, true })
         Check("پدر", Flip(key + "nv", Auto, compat));
         Check("False", Conversion.Flip(key, Auto, compat).Ambiguous.ToString());
     }
-    Check(standard ? "m" : "\\", Flip("پ", Auto, compat));
+    Check("m", Flip("ئ", Auto, compat));
+    Check("ئ", Flip("m", Auto, compat));
+    Check("ئ", Flip("m", ToPersian, compat));
+    Check("m", Flip("ئ", ToEnglish, compat));
+    Check("مسئله", Flip("lsmgi", Auto, compat));
+    Check("lsmgi", Flip("مسئله", Auto, compat));
+    Check("پئپ", Flip("\\m`", Auto, compat));
+    Check("s", Flip("س", Auto, compat));
+    Check("س", Flip("s", Auto, compat));
+    Check("ء", Flip("M", Auto, compat));
+    Check("\\", Flip("پ", Auto, compat));
+    Check("https://example.com ئ", Flip("https://example.com m", Auto, compat));
     var o = new Options(standard, false, PeAliases: false);
     var us = rows[0]; var fa = rows[standard ? 2 : 1];
     for (int i = 0; i < 96; i++)
@@ -75,7 +86,7 @@ foreach (var a in first)
     foreach (var b in second)
     {
         string example = a + b;
-        var mapped = string.Concat(example.Select(c => rows[2][Array.IndexOf(rows[0], c.ToString())]));
+        var mapped = string.Concat(example.Select(c => c == 'm' ? "ئ" : rows[2][Array.IndexOf(rows[0], c.ToString())]));
         Check(mapped, Flip(example));
         Check(example, Flip(mapped));
     }

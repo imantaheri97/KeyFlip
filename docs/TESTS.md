@@ -2,6 +2,10 @@
 
 محیط اجرا Windows 11 x64 بیلد 26300، SDK نسخه 10.0.405 و Windows Desktop Runtime نسخه 10.0.16 بود. این گزارش بر مبنای اجراهای محلی پروژه است. نتیجه آزمون در برنامه های دیگر مربوط به نسخه پوشه ای قبل از تغییر نهایی فونت است.
 
+## نسخه ۱.۰.۲
+
+در حالت پیش فرض هر دو چیدمان، تبدیل دوطرفه m و «ئ»، واژه «مسئله»، کلیدهای «پ»، تمایز s و M و حفاظت از لینک بررسی شد. پیش از اصلاح، تست «ئ» در فارسی استاندارد به جای m خروجی S داشت. پس از اصلاح همه ۳۴۴۸ بررسی موفق بودند. آزمون این نسخه در سطح موتور تبدیل انجام شد.
+
 ## نسخه ۱.۰.۱
 
 ۱۸ بررسی تازه برای دو کلید بک اسلش و بک تیک اضافه شد. تبدیل تکی در جهت خودکار و دستی، واژه «پدر»، وضعیت پیش نمایش و نگاشت برگشت در هر دو چیدمان تایید شدند. تست تطبیق دقیق جدول ویندوز با گزینه اضافی «پ» خاموش اجرا می شود. تست تعاملی برنامه های دیگر مربوط به نسخه قبلی است.
@@ -22,7 +26,7 @@ sghl hdlhk -> سلام ایمان
 اثممخ -> hello
 500 generated sentences checked in both directions.
 500 generated single tokens checked in both directions.
-PASS: 3426 assertions
+PASS: 3448 assertions
 ```
 
 مرجع مستقل کلیدها با خواندن KBDUS، KBDFA و KBDFAR روی همین ویندوز تولید شد و در tests/keys.json قرار دارد. برای هر چیدمان ۴۸ جایگاه عادی و همان جایگاه ها با Shift بررسی شدند. دو حالت فاصله در سمت انگلیسی یک نویسه دارند. در جهت رفت ۹۵ نویسه متمایز و در جهت برگشت ۹۶ ورودی با قاعده انتخاب نخستین تطبیق سنجیده شد. آزمون جمله ها از یک مولد ثابت و فهرستی از واژه ها استفاده می کند. ۵۰۰ نمونه تک واژه ای ترکیب مصنوعی هستند. این اعداد شمار بررسی های نرم افزار هستند و میزان دقت روی زبان طبیعی را نشان نمی دهند.
@@ -55,4 +59,4 @@ PASS: 3426 assertions
 
 ## English summary
 
-The final engine suite passed 3,426 assertions against Windows layout fixtures, deterministic synthetic text, protections and edge cases. Folder-build integration checks before the final font change succeeded in Notepad, Chrome and Word, including the observed cases above. The Chrome masked-field observation did not inspect a password. Telegram was inaccessible. Windows 10, idle CPU, all clipboard formats and concurrent copying, startup, layout switching, full conflict coverage, hosted CI and interactive startup of the final bundled EXE remain unverified. Screenshots are actual WPF renders with synthetic text.
+The final engine suite passed 3,448 assertions against Windows layout fixtures, deterministic synthetic text, protections and edge cases. Folder-build integration checks before the final font change succeeded in Notepad, Chrome and Word, including the observed cases above. The Chrome masked-field observation did not inspect a password. Telegram was inaccessible. Windows 10, idle CPU, all clipboard formats and concurrent copying, startup, layout switching, full conflict coverage, hosted CI and interactive startup of the final bundled EXE remain unverified. Screenshots are actual WPF renders with synthetic text.

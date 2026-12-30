@@ -10,7 +10,7 @@ Select mistyped text in an editable field and press **Ctrl + Alt + K**. KeyFlip 
 
 [Download the portable Windows x64 build](https://github.com/imantaheri97/KeyFlip/releases/latest/download/KeyFlip-Portable-win-x64.zip) or [browse releases](https://github.com/imantaheri97/KeyFlip/releases/latest). Extract, launch KeyFlip.exe, select the mistyped text and press Ctrl + Alt + K.
 
-Starting with v1.0.1, backslash and backtick both produce پ in either layout. Turn off **Map backslash and backtick to پ** to follow the exact Windows tables. Reverse mapping still uses the canonical key for the selected layout.
+In v1.0.2, lowercase `m` and ئ map to each other in both layouts. Backslash and backtick produce پ, which maps back to backslash. Disable **Custom keys for پ and ئ** for the exact Windows tables.
 
 ## Run
 
